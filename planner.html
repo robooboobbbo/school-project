@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner | Joseph Ihebuzoaju</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">Joseph Ihebuzoaju</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="planner.html">Academic Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <p class="eyebrow">Student Management</p>
+      <h1>Academic Planner</h1>
+      <p>Add academic tasks, mark them as completed, and remove them when they are no longer needed.</p>
+    </section>
+
+    <section class="planner-layout">
+      <form id="taskForm" class="task-form">
+        <label for="taskInput">New Task</label>
+        <div class="task-entry">
+          <input id="taskInput" type="text" placeholder="Example: Submit COS 106 assignment">
+          <button class="btn primary" type="submit">Add Task</button>
+        </div>
+        <p id="taskMessage" class="form-message" aria-live="polite"></p>
+      </form>
+
+      <div class="planner-summary">
+        <h2>Planner Summary</h2>
+        <p><strong id="totalTasks">0</strong> total tasks</p>
+        <p><strong id="completedTasks">0</strong> completed tasks</p>
+      </div>
+    </section>
+
+    <section class="task-panel">
+      <h2>Task List</h2>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Joseph Ihebuzoaju.</p>
+  </footer>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
